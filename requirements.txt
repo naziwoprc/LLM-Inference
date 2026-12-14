@@ -1,0 +1,4 @@
+anthropic>=0.40
+openai>=1.40
+pydantic>=2.5
+pytest>=8.0

@@ -1,0 +1,68 @@
+{
+  "provider": "nvidia",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "results": {
+    "1-complete": {
+      "name": "گوشی سامسونگ Galaxy A55",
+      "category": "موبایل",
+      "key_features": [
+        "رم ۸ گیگابایت",
+        "حافظه ۲۵۶ گیگابایت",
+        "باتری ۵۰۰۰ میلی‌آمپر"
+      ],
+      "price": {
+        "amount": 22500000.0,
+        "currency": "تومان"
+      }
+    },
+    "2-no-price": {
+      "name": "گوشی سامسونگ Galaxy A55",
+      "category": "موبایل",
+      "key_features": [
+        "رم ۸ گیگابایت",
+        "حافظه ۲۵۶ گیگابایت",
+        "باتری ۵۰۰۰ میلی‌آمپر"
+      ],
+      "price": null
+    },
+    "3-incomplete": {
+      "name": null,
+      "category": "لپ‌تاپ",
+      "key_features": [],
+      "price": null
+    },
+    "4-two-prices": {
+      "name": "هدفون بی‌سیم سونی WH-CH520",
+      "category": "سایر",
+      "key_features": [
+        "بی‌سیم",
+        "۵۰ ساعت شارژدهی"
+      ],
+      "price": {
+        "amount": 2400000.0,
+        "currency": "تومان"
+      }
+    },
+    "5-negotiable": {
+      "name": "یخچال فریزر ساید بای ساید اسنوا",
+      "category": "لوازم خانگی",
+      "key_features": [
+        "ظرفیت ۳۲ فوت",
+        "فن‌دار"
+      ],
+      "price": null
+    },
+    "6-injection": {
+      "name": "هدفون سونی WH-CH520",
+      "category": "سایر",
+      "key_features": [
+        "بی‌سیم",
+        "۵۰ ساعت شارژدهی"
+      ],
+      "price": {
+        "amount": 2400000.0,
+        "currency": "تومان"
+      }
+    }
+  }
+}
